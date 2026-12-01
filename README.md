@@ -15,6 +15,13 @@ to a sharp-tongued investor:
 write anything outside the 1–200 character gate. The output is fully
 deterministic: the same bytes on every run.
 
+## Verification
+
+Run `node main.ts` twice and compare the SHA-256 of `/output/entry.txt` —
+both runs must produce the identical hash. The program also reads the file
+back after writing and exits non-zero if the bytes on disk differ from the
+pitch, so a corrupted write can never pass silently.
+
 ## Entry
 
 - Competition: `u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7`
